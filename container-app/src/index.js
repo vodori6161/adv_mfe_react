@@ -1,8 +1,7 @@
+
 import React from 'react';
 import ReactDOM from 'react-dom/client';
-import './styles.css';
-
-const App = () => <h1>Hello from Container App!</h1>;
+import App from './bootstrap';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(<App />);
+root.render(<App />)
